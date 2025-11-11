@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Login form</title>
+        <link rel="stylesheet" href="form.css" />
+    </head>
+    <body>
+        <h1>Age verification</h1>
+
+        <p>You must be at least 16 to enter our club</p>
+
+        <main id="background">
+            <section class="field-cont">
+                <label for="first-name">First name</label>
+                <div class="input-div">
+                    <input type="text" name="first-name" id="first-name" />
+                </div>
+            </section>
+
+            <section class="field-cont">
+                <label for="last-name">Last name</label>
+                <div class="input-div">
+                    <input type="text" name="last-name" id="last-name" />
+                </div>
+            </section>
+
+            <section class="field-cont">
+                <label for="name">Age</label>
+                <div class="input-div">
+                    <input type="number" name="name" id="name" min="16" />
+                </div>
+            </section>
+
+            <img src="./id-img.png" alt="A hand that shows an id" />
+        </main>
+    </body>
+</html>
